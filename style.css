@@ -123,17 +123,17 @@ header img[src*="joyce_logo"] {
   display: block;
   height: auto;
   width: auto;
-  max-height: 76px;
+  max-height: 112px;
   max-width: 240px;
   object-fit: contain;
   mix-blend-mode: multiply;
 }
 
-footer img[src*="joyce_logo"] {
+footer .brand-logo {
   display: block;
   height: auto;
   width: auto;
-  max-height: 88px;
+  max-height: 128px;
   max-width: 270px;
   object-fit: contain;
   mix-blend-mode: multiply;
@@ -332,7 +332,7 @@ h3 {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center top;
+  object-position: center 20%;
 }
 
 figcaption {
@@ -465,6 +465,11 @@ figcaption {
 
 .about-copy > p:not(.eyebrow, .professional-registrations) {
   color: var(--color-muted);
+}
+
+.text-highlight {
+  color: var(--color-sage-dark);
+  font-weight: 700;
 }
 
 .faq-container {
@@ -735,13 +740,13 @@ figcaption {
 
 @media (min-width: 48rem) {
   :root {
-    --header-height: 9rem;
+    --header-height: 10.5rem;
   }
 
   .header-content {
     grid-template-columns: minmax(0, 1fr) auto;
     gap: 0.15rem 1rem;
-    padding-block: 0.7rem;
+    padding-block: 0.4rem;
   }
 
   .brand-registrations {
@@ -848,12 +853,13 @@ figcaption {
 
 @media (min-width: 70rem) {
   :root {
-    --header-height: 6.25rem;
+    --header-height: 8rem;
   }
 
   .header-content {
     grid-template-columns: auto minmax(0, 1fr) auto;
-    gap: 1.5rem;
+    gap: 1.25rem;
+    padding-block: 0.35rem;
   }
 
   .main-navigation {
@@ -873,12 +879,31 @@ figcaption {
 
 @media (max-width: 768px) {
   header img[src*="joyce_logo"] {
-    max-height: 58px;
+    max-height: 76px;
     max-width: 185px;
+  }
+
+  .brand-registrations {
+    max-width: 4rem;
+    font-size: 0.58rem;
+  }
+}
+
+@media (max-width: 47.999rem) {
+  :root {
+    --header-height: 8.5rem;
   }
 }
 
 @media (max-width: 22rem) {
+  header img[src*="joyce_logo"] {
+    max-height: 68px;
+  }
+
+  .brand-registrations {
+    max-width: 3.25rem;
+  }
+
   .container {
     width: min(calc(100% - 1.25rem), var(--content-width));
   }
