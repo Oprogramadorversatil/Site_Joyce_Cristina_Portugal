@@ -24,30 +24,6 @@ if (privacyNotice && privacyDismiss) {
   });
 }
 
-function showImageFallback(image, fallbackSelector) {
-  const revealFallback = () => {
-    const fallback = image.parentElement?.querySelector(fallbackSelector);
-
-    if (fallback) {
-      image.hidden = true;
-      fallback.hidden = false;
-    }
-  };
-
-  image.addEventListener("error", revealFallback, { once: true });
-  if (image.complete && image.naturalWidth === 0) {
-    revealFallback();
-  }
-}
-
-document.querySelectorAll(".portrait-frame img").forEach((image) => {
-  showImageFallback(image, ".portrait-fallback");
-});
-
-document.querySelectorAll(".brand-logo").forEach((image) => {
-  showImageFallback(image, ".brand-fallback");
-});
-
 const currentYear = document.querySelector("#current-year");
 if (currentYear) {
   currentYear.textContent = String(new Date().getFullYear());
