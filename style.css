@@ -889,6 +889,18 @@ figcaption {
   }
 }
 
+@media (max-width: 26rem) {
+  header img[src*="joyce_logo"] {
+    max-height: 56px;
+    max-width: 112px;
+  }
+
+  .brand-registrations {
+    max-width: 3rem;
+    font-size: 0.54rem;
+  }
+}
+
 @media (max-width: 47.999rem) {
   :root {
     --header-height: 8.5rem;
@@ -897,11 +909,18 @@ figcaption {
 
 @media (max-width: 22rem) {
   header img[src*="joyce_logo"] {
-    max-height: 68px;
+    max-height: 48px;
+    max-width: 95px;
   }
 
   .brand-registrations {
-    max-width: 3.25rem;
+    max-width: 2.75rem;
+    font-size: 0.5rem;
+  }
+
+  .button-small {
+    padding-inline: 0.5rem;
+    font-size: 0.65rem;
   }
 
   .container {
