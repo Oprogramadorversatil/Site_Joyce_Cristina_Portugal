@@ -105,6 +105,7 @@ summary:focus-visible {
   grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
   gap: 0.15rem 0.75rem;
+  min-height: var(--header-height);
   padding-block: 0.55rem 0.35rem;
 }
 
@@ -117,24 +118,26 @@ summary:focus-visible {
   text-decoration: none;
 }
 
-.brand-logo,
-.header-logo,
-header img[src*="joyce_logo"] {
+header .brand-logo,
+header .header-logo,
+header img[src="assets/joyce_logo.png"] {
   display: block;
   height: auto;
   width: auto;
-  max-height: 112px;
-  max-width: 240px;
+  max-height: 96px;
+  max-width: 320px;
   object-fit: contain;
   mix-blend-mode: multiply;
 }
 
-footer .brand-logo {
+footer .brand-logo,
+footer .footer-logo,
+footer img[src="assets/joyce_logo.png"] {
   display: block;
   height: auto;
   width: auto;
-  max-height: 128px;
-  max-width: 270px;
+  max-height: 105px;
+  max-width: 340px;
   object-fit: contain;
   mix-blend-mode: multiply;
 }
@@ -878,9 +881,11 @@ figcaption {
 }
 
 @media (max-width: 768px) {
-  header img[src*="joyce_logo"] {
-    max-height: 76px;
-    max-width: 185px;
+  header .brand-logo,
+  header .header-logo,
+  header img[src="assets/joyce_logo.png"] {
+    max-height: 68px;
+    max-width: 220px;
   }
 
   .brand-registrations {
@@ -890,14 +895,18 @@ figcaption {
 }
 
 @media (max-width: 26rem) {
-  header img[src*="joyce_logo"] {
-    max-height: 56px;
-    max-width: 112px;
+  .brand-registrations {
+    max-width: 2rem;
+    font-size: 0.46rem;
   }
 
-  .brand-registrations {
-    max-width: 3rem;
-    font-size: 0.54rem;
+  .header-content {
+    column-gap: 0.4rem;
+  }
+
+  .button-small {
+    padding-inline: 0.5rem;
+    font-size: 0.65rem;
   }
 }
 
@@ -908,28 +917,13 @@ figcaption {
 }
 
 @media (max-width: 22rem) {
-  header img[src*="joyce_logo"] {
-    max-height: 48px;
-    max-width: 95px;
-  }
-
   .brand-registrations {
-    max-width: 2.75rem;
-    font-size: 0.5rem;
-  }
-
-  .button-small {
-    padding-inline: 0.5rem;
-    font-size: 0.65rem;
+    max-width: 2rem;
+    font-size: 0.46rem;
   }
 
   .container {
     width: min(calc(100% - 1.25rem), var(--content-width));
-  }
-
-  .button-small {
-    padding-inline: 0.65rem;
-    font-size: 0.7rem;
   }
 
   .privacy-notice {
