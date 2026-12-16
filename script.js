@@ -48,6 +48,11 @@ document.querySelectorAll(".brand-logo").forEach((image) => {
   showImageFallback(image, ".brand-fallback");
 });
 
+const currentYear = document.querySelector("#current-year");
+if (currentYear) {
+  currentYear.textContent = String(new Date().getFullYear());
+}
+
 document.querySelectorAll(".faq-item").forEach((item) => {
   item.querySelector("summary")?.addEventListener("click", () => {
     if (item.open) {
@@ -60,9 +65,4 @@ document.querySelectorAll(".faq-item").forEach((item) => {
       }
     });
   });
-
-  const currentYear = document.querySelector("#current-year");
-  if (currentYear) {
-    currentYear.textContent = String(new Date().getFullYear());
-  }
 });
